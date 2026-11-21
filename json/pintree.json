@@ -1297,6 +1297,13 @@
             "children": [
               {
                 "type": "link",
+                "addDate": 1744811133326,
+                "title": "iFixit：万物皆可修",
+                "icon": "https://logo.clearbit.com/zh.ifixit.com",
+                "url": "https://zh.ifixit.com/"
+              },
+              {
+                "type": "link",
                 "addDate": 1744811130166,
                 "title": "天涯",
                 "icon": "https://logo.clearbit.com/tianya.net",
@@ -2396,6 +2403,20 @@
               },
               {
                 "type": "link",
+                "addDate": 1744811133420,
+                "title": "wallhaven 最佳壁纸",
+                "icon": "https://logo.clearbit.com/wallhaven.cc",
+                "url": "https://wallhaven.cc/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794648915448,
+                "title": "极简壁纸 · 电脑手机桌面壁纸 4K",
+                "icon": "https://logo.clearbit.com/bz.zzzmh.cn",
+                "url": "https://bz.zzzmh.cn/"
+              },
+              {
+                "type": "link",
                 "addDate": 1744811132973,
                 "title": "故宫壁纸 - 故宫博物院",
                 "icon": "https://logo.clearbit.com/www.dpm.org.cn",
@@ -2403,24 +2424,10 @@
               },
               {
                 "type": "link",
-                "addDate": 1744811133127,
-                "title": "极简壁纸_4K超高清",
-                "icon": "https://logo.clearbit.com/bz.zzzmh.cn",
-                "url": "https://bz.zzzmh.cn/index"
-              },
-              {
-                "type": "link",
                 "addDate": 1744811133277,
                 "title": "高清桌面壁纸_美桌网",
                 "icon": "https://logo.clearbit.com/www.win4000.com",
                 "url": "http://www.win4000.com/"
-              },
-              {
-                "type": "link",
-                "addDate": 1744811133420,
-                "title": "wallhaven 最佳壁纸",
-                "icon": "https://logo.clearbit.com/wallhaven.cc",
-                "url": "https://wallhaven.cc/"
               }
             ]
           },
@@ -3487,9 +3494,9 @@
                   {
                     "type": "link",
                     "addDate": 1744811130216,
-                    "title": "aria2 · uGet",
-                    "icon": "https://logo.clearbit.com/sourceforge.net",
-                    "url": "https://sourceforge.net/projects/urlget/"
+                    "title": "aria2",
+                    "icon": "https://logo.clearbit.com/aria2.github.io",
+                    "url": "https://aria2.github.io/"
                   },
                   {
                     "type": "link",
@@ -3517,7 +3524,14 @@
                     "addDate": 1744811131337,
                     "title": "Motrix 下载",
                     "icon": "https://logo.clearbit.com/motrix.app",
-                    "url": "https://motrix.app/zh-CN/download"
+                    "url": "https://motrix.app/zh/download/?channel=stable"
+                  },
+                  {
+                    "type": "link",
+                    "addDate": 1794669789096,
+                    "title": "Rayburst — 重新定义开源下载器",
+                    "icon": "https://logo.clearbit.com/rayburst.pages.dev",
+                    "url": "https://rayburst.pages.dev/#download"
                   },
                   {
                     "type": "link",
@@ -3539,6 +3553,13 @@
                     "title": "iDownerGo Video Downloader & Music Converter",
                     "icon": "https://logo.clearbit.com/idownergo.com",
                     "url": "https://idownergo.com/"
+                  },
+                  {
+                    "type": "link",
+                    "addDate": 1794829840395,
+                    "title": "SwiftDL",
+                    "icon": "https://logo.clearbit.com/github.com",
+                    "url": "https://github.com/harshsinghsv/swiftdl/releases"
                   }
                 ]
               },
@@ -6399,6 +6420,13 @@
             "title": "下载中心",
             "children": [
               {
+                "type": "link",
+                "addDate": 1795269631408,
+                "title": "Komi 商店 — Android、Windows、macOS、Linux",
+                "icon": "https://logo.clearbit.com/komistore.app",
+                "url": "https://komistore.app/download/"
+              },
+              {
                 "type": "folder",
                 "addDate": 1744811131636,
                 "title": "Windows",
@@ -6852,6 +6880,13 @@
                 "title": "阶跃星辰",
                 "icon": "https://logo.clearbit.com/www.stepfun.com",
                 "url": "https://www.stepfun.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794827317930,
+                "title": "千问办公",
+                "icon": "https://logo.clearbit.com/qwenwork.cn",
+                "url": "https://qwenwork.cn/app"
               }
             ]
           },
@@ -6964,6 +6999,13 @@
                 "title": "阶跃星辰开放平台",
                 "icon": "https://logo.clearbit.com/platform.stepfun.com",
                 "url": "https://platform.stepfun.com/interface-key"
+              },
+              {
+                "type": "link",
+                "addDate": 1794834281499,
+                "title": "天翼AI开放平台",
+                "icon": "https://logo.clearbit.com/console.teleai.com.cn",
+                "url": "https://console.teleai.com.cn/model-service-web/system-management/api-key"
               }
             ]
           },
@@ -7182,6 +7224,13 @@
             "addDate": 1744811130244,
             "title": "AIGC 导航",
             "children": [
+              {
+                "type": "link",
+                "addDate": 1794830367652,
+                "title": "51云资源 - 付费、创业参考",
+                "icon": "https://logo.clearbit.com/www.51yzy.cn",
+                "url": "https://www.51yzy.cn/"
+              },
               {
                 "type": "link",
                 "addDate": 1744811130988,
@@ -7440,6 +7489,13 @@
                 "title": "硅语AI知识创业平台",
                 "icon": "https://logo.clearbit.com/app.guiji.cn",
                 "url": "https://app.guiji.cn/openPlatform"
+              },
+              {
+                "type": "link",
+                "addDate": 1794833668103,
+                "title": "TeleAgent 星辰超级智能体",
+                "icon": "https://logo.clearbit.com/agent.teleai.com.cn",
+                "url": "https://agent.teleai.com.cn/teleagent"
               }
             ]
           },
@@ -7720,6 +7776,13 @@
                 "title": "腾讯混元文生视频",
                 "icon": "https://logo.clearbit.com/video.hunyuan.tencent.com",
                 "url": "https://video.hunyuan.tencent.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794826161389,
+                "title": "OiiOii.ai - AI 动画 Agent 团队",
+                "icon": "https://logo.clearbit.com/www.oiioii.tv",
+                "url": "https://www.oiioii.tv/zh/"
               }
             ]
           },
@@ -8558,6 +8621,62 @@
           },
           {
             "type": "folder",
+            "addDate": 1792572460780,
+            "title": "新职业",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1792572402742,
+                "title": "华为云学堂官网-华为云",
+                "icon": "https://logo.clearbit.com/edu.huaweicloud.com",
+                "url": "https://edu.huaweicloud.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1792671066647,
+                "title": "0元领华为云AI认证证书，300元云资源券限时领取_开发者学堂-华为云",
+                "icon": "https://logo.clearbit.com/edu.huaweicloud.com",
+                "url": "https://edu.huaweicloud.com/signup/00ce9d4a32584039a9741d8488d16711?channelCode=edu"
+              },
+              {
+                "type": "link",
+                "addDate": 1792573920134,
+                "title": "码道CodeArts",
+                "icon": "https://logo.clearbit.com/devcloud.cn-north-4.huaweicloud.com",
+                "url": "https://devcloud.cn-north-4.huaweicloud.com/chat/home"
+              },
+              {
+                "type": "link",
+                "addDate": 1792634523966,
+                "title": "Class Central • 寻找最佳课程，无论其存在于哪里。",
+                "icon": "https://logo.clearbit.com/www.classcentral.com",
+                "url": "https://www.classcentral.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1792660208291,
+                "title": "华大华生",
+                "icon": "https://logo.clearbit.com/bgi.x-omics.org",
+                "url": "https://bgi.x-omics.org/all/24158603/39904775"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1794197737288,
+            "title": "医学",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1794197656458,
+                "title": "中国生物医学文献服务系统",
+                "icon": "https://logo.clearbit.com/www.sinomed.ac.cn",
+                "url": "https://www.sinomed.ac.cn/index.jsp"
+              }
+            ]
+          },
+          {
+            "type": "folder",
             "addDate": 1744811131870,
             "title": "英语",
             "children": [
@@ -8603,6 +8722,13 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "link",
+            "addDate": 1794661482391,
+            "title": "DeepTutor - 开源个性化学习伴侣",
+            "icon": "https://logo.clearbit.com/deeptutor.info",
+            "url": "https://deeptutor.info/zh-cn/"
           },
           {
             "type": "link",
@@ -8750,62 +8876,6 @@
             "title": "寻光AI - 开始创作",
             "icon": "https://logo.clearbit.com/xunguang.damo-vision.com",
             "url": "https://xunguang.damo-vision.com/#/project"
-          },
-          {
-            "type": "folder",
-            "addDate": 1792572460780,
-            "title": "新职业",
-            "children": [
-              {
-                "type": "link",
-                "addDate": 1792572402742,
-                "title": "华为云学堂官网-华为云",
-                "icon": "https://logo.clearbit.com/edu.huaweicloud.com",
-                "url": "https://edu.huaweicloud.com/"
-              },
-              {
-                "type": "link",
-                "addDate": 1792671066647,
-                "title": "0元领华为云AI认证证书，300元云资源券限时领取_开发者学堂-华为云",
-                "icon": "https://logo.clearbit.com/edu.huaweicloud.com",
-                "url": "https://edu.huaweicloud.com/signup/00ce9d4a32584039a9741d8488d16711?channelCode=edu"
-              },
-              {
-                "type": "link",
-                "addDate": 1792573920134,
-                "title": "码道CodeArts",
-                "icon": "https://logo.clearbit.com/devcloud.cn-north-4.huaweicloud.com",
-                "url": "https://devcloud.cn-north-4.huaweicloud.com/chat/home"
-              },
-              {
-                "type": "link",
-                "addDate": 1792634523966,
-                "title": "Class Central • 寻找最佳课程，无论其存在于哪里。",
-                "icon": "https://logo.clearbit.com/www.classcentral.com",
-                "url": "https://www.classcentral.com/"
-              },
-              {
-                "type": "link",
-                "addDate": 1792660208291,
-                "title": "华大华生",
-                "icon": "https://logo.clearbit.com/bgi.x-omics.org",
-                "url": "https://bgi.x-omics.org/all/24158603/39904775"
-              }
-            ]
-          },
-          {
-            "type": "folder",
-            "addDate": 1794197737288,
-            "title": "医学",
-            "children": [
-              {
-                "type": "link",
-                "addDate": 1794197656458,
-                "title": "中国生物医学文献服务系统",
-                "icon": "https://logo.clearbit.com/www.sinomed.ac.cn",
-                "url": "https://www.sinomed.ac.cn/index.jsp"
-              }
-            ]
           }
         ]
       },
@@ -9007,6 +9077,13 @@
                 "title": "SaltyLeo 的书架",
                 "icon": "https://logo.clearbit.com/book.saltyleo.com",
                 "url": "https://book.saltyleo.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794832497611,
+                "title": "中文维基文库，自由的图书馆",
+                "icon": "https://logo.clearbit.com/zh.wikisource.org",
+                "url": "https://zh.wikisource.org/"
               }
             ]
           },
@@ -9534,6 +9611,13 @@
             "title": "健康第一网一站式满足健康需要！",
             "icon": "https://logo.clearbit.com/www.tunyi.cn",
             "url": "http://www.tunyi.cn/"
+          },
+          {
+            "type": "link",
+            "addDate": 1794640785079,
+            "title": "道教學術資訊網站首頁",
+            "icon": "https://logo.clearbit.com/ctcwri.org",
+            "url": "http://ctcwri.org/godking.htm"
           }
         ]
       },
@@ -10641,13 +10725,6 @@
               },
               {
                 "type": "link",
-                "addDate": 1744811133326,
-                "title": "iFixit：万物皆可修",
-                "icon": "https://logo.clearbit.com/zh.ifixit.com",
-                "url": "https://zh.ifixit.com/"
-              },
-              {
-                "type": "link",
                 "addDate": 1791374261180,
                 "title": "🧪 屋里学家的物理实验室",
                 "icon": "https://logo.clearbit.com/8.163.8.67",
@@ -11135,6 +11212,20 @@
                 "title": "OpenCut 剪映替换网页编辑",
                 "icon": "https://logo.clearbit.com/opencut.app",
                 "url": "https://opencut.app/projects"
+              },
+              {
+                "type": "link",
+                "addDate": 1794712056552,
+                "title": "Concat: 对标剪映",
+                "icon": "https://logo.clearbit.com/concat.standalones.org",
+                "url": "https://concat.standalones.org/#download"
+              },
+              {
+                "type": "link",
+                "addDate": 1794717034326,
+                "title": "pyVideoTrans官网-开源免费视频翻译配音软件 pyvideotrans.com pyvideotrans github github.com/jianchang512/pyvideotrans",
+                "icon": "https://logo.clearbit.com/pyvideotrans.com",
+                "url": "https://pyvideotrans.com/"
               }
             ]
           },
@@ -12367,6 +12458,27 @@
                 "title": "一饭封神 - AI智能菜谱生成平台",
                 "icon": "https://logo.clearbit.com/eat.lz-t.top",
                 "url": "https://eat.lz-t.top/"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1794706940382,
+            "title": "办公学习",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1794706916709,
+                "title": "【Word联盟】Word2007官方下载免费完整版 Word教程 Word2003 Word2010",
+                "icon": "https://logo.clearbit.com/www.wordlm.com",
+                "url": "http://www.wordlm.com/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794706958476,
+                "title": "懒人Excel - Excel 函数公式、操作技巧、数据分析、图表模板、VBA、数据透视表教程",
+                "icon": "https://logo.clearbit.com/www.lanrenexcel.com",
+                "url": "https://www.lanrenexcel.com/"
               }
             ]
           },
@@ -15055,6 +15167,20 @@
                 "title": "Free Download | Anaconda",
                 "icon": "https://logo.clearbit.com/www.anaconda.com",
                 "url": "https://www.anaconda.com/download"
+              },
+              {
+                "type": "link",
+                "addDate": 1794660794517,
+                "title": "TheAlgorithms/Python",
+                "icon": "https://logo.clearbit.com/thealgorithms.github.io",
+                "url": "https://thealgorithms.github.io/Python/"
+              },
+              {
+                "type": "link",
+                "addDate": 1794832288559,
+                "title": "pycharm官网下载",
+                "icon": "https://logo.clearbit.com/pycharm.pro",
+                "url": "https://pycharm.pro/download"
               }
             ]
           },
@@ -15969,17 +16095,17 @@
           },
           {
             "type": "link",
-            "addDate": 1744811132773,
-            "title": "Mathic：神奇的快速数学搜索游戏",
-            "icon": "https://logo.clearbit.com/www.worchle.com",
-            "url": "https://www.worchle.com/mathic/"
-          },
-          {
-            "type": "link",
             "addDate": 1744811132957,
             "title": "在线模拟器游戏",
             "icon": "https://logo.clearbit.com/www.emu666.com",
             "url": "https://www.emu666.com/"
+          },
+          {
+            "type": "link",
+            "addDate": 1794662573508,
+            "title": "CrazyGames",
+            "icon": "https://logo.clearbit.com/www.crazygames.com",
+            "url": "https://www.crazygames.com/"
           }
         ]
       }
