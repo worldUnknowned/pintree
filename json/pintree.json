@@ -3241,6 +3241,13 @@
                 "children": [
                   {
                     "type": "link",
+                    "addDate": 1794195825679,
+                    "title": "网易UU远程下载",
+                    "icon": "https://logo.clearbit.com/uuyc.163.com",
+                    "url": "https://uuyc.163.com/download/"
+                  },
+                  {
+                    "type": "link",
                     "addDate": 1744811130186,
                     "title": "连连控 - 远程控制",
                     "icon": "https://logo.clearbit.com/www.asklink.com",
@@ -3287,15 +3294,15 @@
                     "title": "Deskreen - 设备转换为辅助屏",
                     "icon": "https://logo.clearbit.com/deskreen.com",
                     "url": "https://deskreen.com/zh-CN/"
-                  },
-                  {
-                    "type": "link",
-                    "addDate": 1794195825679,
-                    "title": "网易UU远程下载",
-                    "icon": "https://logo.clearbit.com/uuyc.163.com",
-                    "url": "https://uuyc.163.com/download/"
                   }
                 ]
+              },
+              {
+                "type": "link",
+                "addDate": 1795574675167,
+                "title": "CloudDrive2挂载为系统盘",
+                "icon": "https://logo.clearbit.com/www.clouddrive2.com",
+                "url": "https://www.clouddrive2.com/download.html"
               }
             ]
           },
@@ -3665,13 +3672,6 @@
                     "title": "WPS",
                     "icon": "https://logo.clearbit.com/platform.wps.cn",
                     "url": "https://platform.wps.cn/"
-                  },
-                  {
-                    "type": "link",
-                    "addDate": 1744811131453,
-                    "title": "WPS AI",
-                    "icon": "https://logo.clearbit.com/ai.wps.cn",
-                    "url": "https://ai.wps.cn/"
                   },
                   {
                     "type": "link",
@@ -6421,6 +6421,13 @@
             "children": [
               {
                 "type": "link",
+                "addDate": 1795396527029,
+                "title": "GitHub 开源软件商店 · 开源软件聚合平台",
+                "icon": "https://logo.clearbit.com/git.hiwiki.org",
+                "url": "https://git.hiwiki.org/zh-CN"
+              },
+              {
+                "type": "link",
                 "addDate": 1795269631408,
                 "title": "Komi 商店 — Android、Windows、macOS、Linux",
                 "icon": "https://logo.clearbit.com/komistore.app",
@@ -6918,6 +6925,27 @@
               },
               {
                 "type": "link",
+                "addDate": 1793268025648,
+                "title": "智谱丨BigModel 平台",
+                "icon": "https://logo.clearbit.com/bigmodel.cn",
+                "url": "https://bigmodel.cn/apikey/platform"
+              },
+              {
+                "type": "link",
+                "addDate": 1794389804739,
+                "title": "API Keys-千问AI平台",
+                "icon": "https://logo.clearbit.com/platform.qianwenai.com",
+                "url": "https://platform.qianwenai.com/home/api-keys"
+              },
+              {
+                "type": "link",
+                "addDate": 1796998215628,
+                "title": "免费额度-千问AI平台",
+                "icon": "https://logo.clearbit.com/platform.qianwenai.com",
+                "url": "https://platform.qianwenai.com/home/benefits"
+              },
+              {
+                "type": "link",
                 "addDate": 1791373161024,
                 "title": "Agnes",
                 "icon": "https://logo.clearbit.com/platform.agnes-ai.cn",
@@ -6953,24 +6981,10 @@
               },
               {
                 "type": "link",
-                "addDate": 1793268025648,
-                "title": "智谱丨BigModel 平台",
-                "icon": "https://logo.clearbit.com/bigmodel.cn",
-                "url": "https://bigmodel.cn/console/overview"
-              },
-              {
-                "type": "link",
                 "addDate": 1793326922612,
                 "title": "讯飞星辰MaaS",
                 "icon": "https://logo.clearbit.com/maas.xfyun.cn",
                 "url": "https://maas.xfyun.cn/apikey"
-              },
-              {
-                "type": "link",
-                "addDate": 1794389804739,
-                "title": "API Keys-千问AI平台",
-                "icon": "https://logo.clearbit.com/platform.qianwenai.com",
-                "url": "https://platform.qianwenai.com/home/api-keys"
               },
               {
                 "type": "link",
@@ -7006,6 +7020,34 @@
                 "title": "天翼AI开放平台",
                 "icon": "https://logo.clearbit.com/console.teleai.com.cn",
                 "url": "https://console.teleai.com.cn/model-service-web/system-management/api-key"
+              },
+              {
+                "type": "link",
+                "addDate": 1795351910956,
+                "title": "硅基流动 SiliconFlow",
+                "icon": "https://logo.clearbit.com/cloud.siliconflow.cn",
+                "url": "https://cloud.siliconflow.cn/me/account/ak"
+              },
+              {
+                "type": "link",
+                "addDate": 1796009489609,
+                "title": "型号 |TokenRouter",
+                "icon": "https://logo.clearbit.com/www.tokenrouter.com",
+                "url": "https://www.tokenrouter.com/console/token"
+              },
+              {
+                "type": "link",
+                "addDate": 1796221186481,
+                "title": "API 密钥 | TokenPlus",
+                "icon": "https://logo.clearbit.com/www.tokenplus.cn",
+                "url": "https://www.tokenplus.cn/workspace/1f943d16-f04a-44a0-bfec-d40c7fab8ced/api-keys"
+              },
+              {
+                "type": "link",
+                "addDate": 1796995634026,
+                "title": "Runcomputer - API Key",
+                "icon": "https://logo.clearbit.com/runcomputer.id",
+                "url": "https://runcomputer.id/dashboard#apikey"
               }
             ]
           },
@@ -8040,6 +8082,13 @@
                     "title": "朱雀AI检测助手",
                     "icon": "https://logo.clearbit.com/matrix.tencent.com",
                     "url": "https://matrix.tencent.com/ai-detect/"
+                  },
+                  {
+                    "type": "link",
+                    "addDate": 1744811131453,
+                    "title": "WPS AI",
+                    "icon": "https://logo.clearbit.com/ai.wps.cn",
+                    "url": "https://ai.wps.cn/"
                   }
                 ]
               },
@@ -8658,6 +8707,27 @@
                 "title": "华大华生",
                 "icon": "https://logo.clearbit.com/bgi.x-omics.org",
                 "url": "https://bgi.x-omics.org/all/24158603/39904775"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1795515623846,
+            "title": "K12 教育",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1795515638481,
+                "title": "懂了鸭",
+                "icon": "https://logo.clearbit.com/dongleya.qq.com",
+                "url": "https://dongleya.qq.com/community?view=featured"
+              },
+              {
+                "type": "link",
+                "addDate": 1794233596333,
+                "title": "中小学·高中知识图谱",
+                "icon": "https://logo.clearbit.com/math.pansgo.com",
+                "url": "https://math.pansgo.com/"
               }
             ]
           },
@@ -10242,13 +10312,6 @@
               },
               {
                 "type": "link",
-                "addDate": 1744811130468,
-                "title": "兔二工具 - 一个很有范的工具合集",
-                "icon": "https://logo.clearbit.com/www.tool2.cn",
-                "url": "https://www.tool2.cn/"
-              },
-              {
-                "type": "link",
                 "addDate": 1744811131220,
                 "title": "All2All | 免费在线格式转换工具",
                 "icon": "https://logo.clearbit.com/www.alltoall.net",
@@ -10906,6 +10969,13 @@
             "title": "Gimhoy网盘 | pan.Gimhoy.com",
             "icon": "https://logo.clearbit.com/pan.gimhoy.com",
             "url": "https://pan.gimhoy.com/manage"
+          },
+          {
+            "type": "link",
+            "addDate": 1795312774958,
+            "title": "天气时钟看板",
+            "icon": "https://logo.clearbit.com/teojs.github.io",
+            "url": "https://teojs.github.io/clock-dashboard/"
           }
         ]
       },
@@ -12430,13 +12500,6 @@
                 "title": "第一教程网 有些无法观看",
                 "icon": "https://logo.clearbit.com/www.diyijc.com",
                 "url": "https://www.diyijc.com/"
-              },
-              {
-                "type": "link",
-                "addDate": 1794233596333,
-                "title": "中小学·高中知识图谱",
-                "icon": "https://logo.clearbit.com/math.pansgo.com",
-                "url": "https://math.pansgo.com/"
               }
             ]
           },
@@ -12635,6 +12698,41 @@
             "title": "同花顺Mac版",
             "icon": "https://logo.clearbit.com/product.10jqka.com.cn",
             "url": "https://product.10jqka.com.cn/mac/index.html"
+          },
+          {
+            "type": "link",
+            "addDate": 1796648714532,
+            "title": "华泰柏瑞基金",
+            "icon": "https://logo.clearbit.com/www.huatai-pb.com",
+            "url": "https://www.huatai-pb.com/"
+          },
+          {
+            "type": "link",
+            "addDate": 1796648767280,
+            "title": "广发基金",
+            "icon": "https://logo.clearbit.com/www.gffunds.com.cn",
+            "url": "https://www.gffunds.com.cn/"
+          },
+          {
+            "type": "link",
+            "addDate": 1796708924871,
+            "title": "信息公示 - 中国基金业协会",
+            "icon": "https://logo.clearbit.com/gs.amac.org.cn",
+            "url": "https://gs.amac.org.cn/"
+          },
+          {
+            "type": "link",
+            "addDate": 1796950870064,
+            "title": "广发 薛扉",
+            "icon": "https://logo.clearbit.com/human.amac.org.cn",
+            "url": "https://human.amac.org.cn/amac-infodisc/res/pof/person/personDetail.html?accountId=2112221758188577&userId=1700000000699034"
+          },
+          {
+            "type": "link",
+            "addDate": 1796950832158,
+            "title": "华泰柏瑞 毛伟",
+            "icon": "https://logo.clearbit.com/human.amac.org.cn",
+            "url": "https://human.amac.org.cn/amac-infodisc/res/pof/person/personDetail.html?accountId=1701006109102451&userId=1700000000699046"
           }
         ]
       },
